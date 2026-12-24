@@ -16,7 +16,7 @@ Me apasiona crear soluciones tecnológicas prácticas, desde aplicaciones web y 
 
 ### 📌 Proyectos Destacados
 
-* **[AppCafeteria (CafeteriaUMG)]([https://github.com/RodMartinezz](https://github.com/RodMartinezz/AppCafeteria.git)):** Aplicación móvil y backend para el pedido de alimentos de la cafetería universitaria, desarrollada con React Native, FastAPI y Firebase.
+* **[AppCafeteria [CafeteriaUMG]([https://github.com/RodMartinezz](https://github.com/RodMartinezz/AppCafeteria.git)):** Aplicación móvil y backend para el pedido de alimentos de la cafetería universitaria, desarrollada con React Native, FastAPI y Firebase.
 * **Sistema de Punto de Venta para Aguas de Sabores *[privado]*:** Aplicación de escritorio ligera para el control financiero, automatización de impresión de tickets y gráficas quincenales de ganancias y pérdidas.
 * **PFOweb ([PFO Celosías](https://github.com/RodMartinezz/PFOweb.git)):** Sitio web y gestión de base de datos con MongoDB para el negocio de venta de celosías de aluminio, ventanas y herrajes, optimizando el flujo de cotizaciones.
 * **Juego de Supervivencia 3D en Navegador:**[Ver repo](https://github.com/RodMartinezz/HTML-survivor-Game-Vibe-Coding-Project) Videojuego en primera persona desarrollado con HTML y Three.js.
