@@ -6,7 +6,7 @@ Me apasiona crear soluciones tecnológicas prácticas, desde aplicaciones web y 
 
 ### 🚀 Tecnologías y Herramientas
 
-**IA y Flujo de Trabajo:** Vibe Coding (prototipado rápido e ingeniería de prompts), Hugging Face Transformers
+* **IA y Flujo de Trabajo:** Vibe Coding (prototipado rápido e ingeniería de prompts), Hugging Face Transformers
 * **Lenguajes y Bases de Datos:** Python, SQL, C, C++, JavaScript
 * **Frontend y Móvil:** HTML, CSS, React Native (Expo)
 * **Backend y Nube:** FastAPI, Firebase, MongoDB, AWS
